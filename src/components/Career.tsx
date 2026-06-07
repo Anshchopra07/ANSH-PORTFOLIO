@@ -18,7 +18,7 @@ const Career = () => {
                 <h4>Software Development Intern</h4>
                 <h5>Conation Technologies</h5>
               </div>
-              <h3>May 2025 - June 2025</h3>
+              <h3>May 2025 - July 2025</h3>
             </div>
             <p>
               Working as a full-time software development intern. Engaged in building software solutions and expanding technical expertise in professional environments.
@@ -42,7 +42,7 @@ const Career = () => {
                 <h4>Class XII - SSC, Computer Science</h4>
                 <h5>Shriman Bhausaheb Zadbuke Mahavidyalaya</h5>
               </div>
-              <h3>2021 - 2023</h3>
+              <h3>2023</h3>
             </div>
             <p>
               Completed higher secondary education in Barshi, Maharashtra with an aggregate score of 80.83%.

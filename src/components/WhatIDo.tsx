@@ -90,19 +90,24 @@ const WhatIDo = () => {
               <h3>DEVELOPER</h3>
               <h4>Description</h4>
               <p>
-                Building scalable and interactive web applications, focusing on full-stack development and robust backend architectures.
+                Building robust applications, specializing in full-stack software development, database design, frameworks, and system architectures.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
+                <div className="what-tags">C</div>
                 <div className="what-tags">C++</div>
                 <div className="what-tags">C#</div>
-                <div className="what-tags">SQL</div>
-                <div className="what-tags">JavaScript</div>
-                <div className="what-tags">ReactJS</div>
-                <div className="what-tags">Spring Boot</div>
+                <div className="what-tags">.NET</div>
                 <div className="what-tags">HTML</div>
                 <div className="what-tags">CSS</div>
-                <div className="what-tags">Visual Studio</div>
+                <div className="what-tags">SQL</div>
+                <div className="what-tags">MySQL</div>
+                <div className="what-tags">DBMS</div>
+                <div className="what-tags">OOP</div>
+                <div className="what-tags">DSA</div>
+                <div className="what-tags">OS</div>
+                <div className="what-tags">Git</div>
+                <div className="what-tags">GitHub</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -126,21 +131,23 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>AI & ML</h3>
+              <h3>DATA & AI/ML</h3>
               <h4>Description</h4>
               <p>
-                Creating intelligent solutions using machine learning and deep learning techniques for predictive modeling and automation.
+                Analyzing data, engineering pipelines, modeling predictive solutions, and optimizing performance using advanced AI tools.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">Python</div>
                 <div className="what-tags">NumPy</div>
                 <div className="what-tags">Pandas</div>
-                <div className="what-tags">TensorFlow</div>
-                <div className="what-tags">OpenCV</div>
-                <div className="what-tags">LSTM</div>
-                <div className="what-tags">CNN</div>
-                <div className="what-tags">Generative AI</div>
+                <div className="what-tags">Excel</div>
+                <div className="what-tags">Power BI</div>
+                <div className="what-tags">ML Basics</div>
+                <div className="what-tags">Data Preprocessing</div>
+                <div className="what-tags">Model Building</div>
+                <div className="what-tags">ChatGPT</div>
+                <div className="what-tags">GitHub Copilot</div>
+                <div className="what-tags">Claude</div>
               </div>
               <div className="what-arrow"></div>
             </div>
